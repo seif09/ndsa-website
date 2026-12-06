@@ -71,6 +71,31 @@
 
 .contact-cards li + li { margin-top: .25rem; }
 
+.contact-directory { align-items: start; }
+
+.contact-directory h3 {
+  color: var(--ndsa-deep-red);
+  font-weight: 700;
+}
+
+.contact-directory ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-directory li {
+  border-top: 1px solid var(--ndsa-border);
+  padding-block: .75rem;
+}
+
+.contact-directory li:last-child { padding-bottom: 0; }
+
+.contact-directory p {
+  margin: .15rem 0 .25rem;
+  color: var(--contact-muted);
+}
+
 .contact-icon {
   display: grid;
   place-items: center;
