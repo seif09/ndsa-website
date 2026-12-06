@@ -35,7 +35,7 @@ document.querySelector("[data-site-footer]").outerHTML = `
       </div>
 
       <div class="site-footer-bottom">
-        <span>Website-Entwurf</span>
+        <span>Neue Deutsche Schule Alexandria</span>
         <a href="kontakt.html">Alle Kontaktmöglichkeiten <span aria-hidden="true">→</span></a>
       </div>
     </div>

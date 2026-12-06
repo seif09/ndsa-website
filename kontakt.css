@@ -1,0 +1,131 @@
+.contact-page {
+  --contact-surface: #f6f6f3;
+  --contact-muted: #595959;
+  color: var(--ndsa-charcoal);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.contact-page h1,
+.contact-page h2 {
+  font-family: inherit;
+  line-height: 1.15;
+}
+
+.contact-page h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); }
+.contact-page h2 { font-size: clamp(1.75rem, 3vw, 2.25rem); }
+
+.contact-page .intro,
+.contact-visit {
+  background: var(--contact-surface);
+}
+
+.contact-page .intro { border-bottom: 4px solid var(--ndsa-gold); }
+
+.contact-page a {
+  color: var(--ndsa-deep-red);
+  overflow-wrap: anywhere;
+}
+
+.contact-page .button {
+  min-height: 44px;
+  background: var(--ndsa-red);
+  color: white;
+}
+
+.contact-page .button:hover { background: var(--ndsa-deep-red); }
+
+.contact-page .contact-secondary {
+  background: white;
+  border: 1px solid var(--ndsa-border);
+  color: var(--ndsa-charcoal);
+}
+
+.contact-page .contact-secondary:hover {
+  background: white;
+  border-color: var(--ndsa-deep-red);
+  color: var(--ndsa-deep-red);
+}
+
+.contact-page .button:disabled {
+  background: #eeeeeb;
+  color: var(--contact-muted);
+  opacity: 1;
+}
+
+.contact-page :focus-visible {
+  outline: 3px solid var(--ndsa-focus);
+  outline-offset: 3px;
+}
+
+.contact-cards article,
+.contact-page form {
+  background: white;
+  border: 1px solid var(--ndsa-border);
+}
+
+.contact-cards ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-cards li + li { margin-top: .25rem; }
+
+.contact-icon {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: 1rem;
+  border-radius: .65rem;
+  background: var(--contact-surface);
+  color: var(--ndsa-deep-red);
+}
+
+.contact-icon svg { width: 24px; height: 24px; }
+.contact-visit .contact-icon { background: white; }
+
+.contact-visit {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border-radius: 1rem;
+}
+
+.contact-visit .button { margin-top: 1rem; }
+.contact-visit p { margin: .35rem 0 .5rem; }
+
+.contact-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1rem;
+}
+
+.contact-fields[hidden] { display: none; }
+
+.contact-page input,
+.contact-page select,
+.contact-page textarea {
+  min-height: 44px;
+  border-color: #8c8c85;
+  color: var(--ndsa-charcoal);
+}
+
+.contact-page textarea { resize: vertical; }
+
+.contact-required {
+  margin: 0 0 1rem;
+  color: var(--contact-muted);
+  font-size: .875rem;
+}
+
+#contact-unavailable {
+  padding: .85rem 1rem;
+  border-inline-start: 4px solid var(--ndsa-gold);
+  background: var(--contact-surface);
+}
+
+@media (max-width: 760px) {
+  .contact-visit, .contact-fields { grid-template-columns: 1fr; }
+}
