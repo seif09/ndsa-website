@@ -17,7 +17,7 @@ document.querySelector("[data-site-footer]").outerHTML = `
           </address>
           <ul class="site-footer-links">
             <li><a href="tel:+2035168802" aria-label="Empfang anrufen: +20 3 516 8802">+20 3 516 8802</a></li>
-            <li><a href="mailto:omneya.gaber@ndsalex.de">omneya.gaber@ndsalex.de</a></li>
+            <li><a href="mailto:sekretariat@ndsalex.de">sekretariat@ndsalex.de</a></li>
             <li><a href="kontakt.html#anfahrt">Anfahrt planen <span aria-hidden="true">→</span></a></li>
           </ul>
         </section>
