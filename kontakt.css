@@ -145,11 +145,14 @@
   font-size: .875rem;
 }
 
-#contact-unavailable {
+#contact-status:not(:empty) {
   padding: .85rem 1rem;
   border-inline-start: 4px solid var(--ndsa-gold);
   background: var(--contact-surface);
 }
+
+#contact-status:empty,
+#kontaktformular > [hidden] { display: none; }
 
 @media (max-width: 760px) {
   .contact-visit, .contact-fields { grid-template-columns: 1fr; }

@@ -147,13 +147,11 @@
     </section>
 
     <section class="section contact" id="kontaktformular">
-      <div>
+      <div id="contact-intro">
         <h2>Nachricht schreiben</h2>
         <p>Bitte senden Sie über das Kontaktformular keine Ausweiskopien oder Bewerbungsunterlagen.</p>
-        <p id="contact-unavailable">Der Online-Versand ist derzeit nicht verfügbar. Schreiben Sie uns gerne direkt an <a href="mailto:omneya.gaber@ndsalex.de">omneya.gaber@ndsalex.de</a>.</p>
       </div>
-      <!-- Set action to the Formspree endpoint when online submission is ready. -->
-      <form id="contact" method="post">
+      <form id="contact" action="https://formspree.io/f/mzegbkqb" method="POST">
         <p class="contact-required">Mit * gekennzeichnete Felder sind Pflichtfelder.</p>
         <div class="contact-fields">
           <label>Ihr Name *<input name="name" required autocomplete="name"></label>
@@ -170,8 +168,14 @@
           <label>Schuljahr<input name="year" placeholder="z. B. 2027/28" disabled></label>
         </div>
         <label>Ihre Nachricht *<textarea name="message" required rows="5"></textarea></label>
-        <button class="button" type="submit" disabled>Nachricht senden</button>
+        <button class="button" type="submit">Nachricht senden</button>
+        <p id="contact-status" role="status"></p>
       </form>
+      <div id="contact-confirmation" hidden>
+        <h2 tabindex="-1">Vielen Dank für Ihre Nachricht!</h2>
+        <p>Wir melden uns so bald wie möglich bei Ihnen.</p>
+        <a class="button" href="index.html">Zur Startseite</a>
+      </div>
     </section>
   </main>
   <div data-site-footer></div>
