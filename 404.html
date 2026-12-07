@@ -8,8 +8,12 @@
   <!-- The server can display this page at a missing URL in any directory. -->
   <base href="/">
   <script>
-    if (location.protocol === "file:" || location.pathname.endsWith("/404.html")) {
-      document.querySelector("base").href = "./";
+    const siteBase = document.querySelector("base");
+    if (location.hostname === "seif09.github.io" &&
+        location.pathname.startsWith("/ndsa-website/")) {
+      siteBase.href = "/ndsa-website/";
+    } else if (location.protocol === "file:" || location.pathname === "/404.html") {
+      siteBase.href = "./";
     }
   </script>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
