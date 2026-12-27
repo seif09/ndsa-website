@@ -133,10 +133,50 @@ p:last-child { margin-bottom: 0; }
   overflow-wrap: anywhere;
 }
 
-[aria-labelledby="schulleben-titel"] .grid h3 a,
-#archive-posts h3 a {
+.grid .post-card {
+  padding: 0;
+  background: white;
+}
+
+.post-card-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 11px 11px 0 0;
+  background: var(--ndsa-surface);
+}
+
+.post-card-copy {
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.post-card-category {
+  margin: 0;
+  color: var(--ndsa-deep-red);
+  font-size: .75rem;
   font-weight: 700;
+}
+
+.post-card-date {
+  display: block;
+  color: var(--ndsa-muted);
+  font-size: .875rem;
+}
+
+.post-card h3 {
+  margin: .375rem 0 0;
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+
+.post-card h3 a {
+  color: var(--ndsa-charcoal);
   text-decoration: none;
+}
+
+.post-card h3 a:hover {
+  text-decoration: underline;
 }
 
 figure { margin: 0; }

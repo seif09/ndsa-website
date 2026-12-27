@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">Neue Deutsche Schule Alexandria</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a58a29"/>
+      <stop offset=".32" stop-color="#e9d66e"/>
+      <stop offset=".57" stop-color="#fff5a5"/>
+      <stop offset="1" stop-color="#997e26"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#b8a044"/>
+      <stop offset=".48" stop-color="#fff5a3"/>
+      <stop offset=".75" stop-color="#e9d36b"/>
+      <stop offset="1" stop-color="#aa892c"/>
+    </linearGradient>
+    <filter id="shadow" x="-.1" y="-.1" width="1.2" height="1.2" color-interpolation-filters="sRGB">
+      <feDropShadow dx="6" dy="8" stdDeviation="6" flood-opacity=".52"/>
+    </filter>
+  </defs>
+  <circle cx="512" cy="512" r="512" fill="url(#rim)"/>
+  <circle cx="512" cy="512" r="494" fill="url(#gold)"/>
+  <g filter="url(#shadow)">
+    <path fill="#080807" d="M258 908C117 816 38 668 38 513C38 358 111 217 231 129C279 94 345 113 395 139C481 184 519 261 512 331C504 428 448 475 352 524C254 574 194 623 190 698C186 783 219 854 258 908Z"/>
+    <path fill="#e5002d" d="M288 92C382 39 484 27 568 42C817 73 984 281 984 489C981 563 922 625 838 644C735 675 646 601 617 510C587 417 627 321 607 248C583 150 461 102 288 92Z"/>
+    <path fill="#ffea00" d="M985 520C980 777 771 984 512 984C377 984 267 926 237 842C205 751 269 624 373 597C453 576 507 601 571 649C626 691 702 742 765 733C850 722 951 624 985 520Z"/>
+  </g>
+  <g fill="url(#gold)" filter="url(#shadow)">
+    <path fill-rule="evenodd" d="M171 181H282C371 181 427 228 427 301C427 376 370 423 279 423H171V416C197 416 203 409 203 386V218C203 195 197 188 171 188ZM275 196V385C275 401 279 407 293 407C327 407 347 370 347 302C347 232 325 196 286 196Z"/>
+    <path d="M878 273V349H871C862 309 836 285 800 285C774 285 754 298 754 319C754 341 778 355 807 370C853 393 888 413 888 455C888 497 852 520 804 520C769 520 744 503 727 501C716 501 709 507 705 517H697V430H704C718 476 750 505 789 505C817 505 833 493 833 474C833 451 811 437 772 417C724 391 699 370 699 337C699 296 736 270 783 270C817 270 843 288 859 288C866 288 869 283 871 273Z"/>
+  </g>
+  <path fill="#080807" fill-rule="evenodd" filter="url(#shadow)" d="M416 677H437L535 890C543 907 546 913 552 914V922H430V914C458 914 467 910 456 884L438 846H370L357 878C345 905 357 914 383 914V922H308V914C323 911 331 895 342 870ZM404 758L376 830H432Z"/>
+</svg>

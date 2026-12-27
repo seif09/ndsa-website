@@ -17,6 +17,6 @@ Die Seiteninhalte stehen in den jeweiligen HTML-Dateien. Kopfzeile und Navigatio
 Das Kontaktformular öffnet eine E-Mail im lokalen E-Mail-Programm. Die Website selbst speichert und versendet keine Daten. Die Empfängeradresse in kontakt.html beim Attribut data-recipient und in den sichtbaren Kontaktdaten pflegen.
 
 
-Neue Schulberichte als Artikelseiten anlegen und von schulleben.html aus verlinken. Freigegebene Bilder lokal unter assets ablegen und mit Alternativtext versehen.
+Schulberichte im lokalen Editor unter `admin/` pflegen. Die Anleitung steht in [admin/README.md](admin/README.md).
 
 Der Navigationsbutton „Jetzt anmelden“ öffnet das NDSA-Onlineformular in einem neuen Tab.

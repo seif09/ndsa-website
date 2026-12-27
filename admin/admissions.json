@@ -1,0 +1,46 @@
+{
+  "admissions": [
+    {
+      "start": "2026-11-15",
+      "end": "2026-12-31",
+      "interview": "Gespräche im Januar 2027. Den genauen Termin erhalten Sie per E-Mail.",
+      "url": "https://schooleverywhere-ndsa.com/schooleverywhere/management/onlineadmission/applyonline/onlineadmission1.php",
+      "forceClosed": false
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-27",
+      "interview": "Schuljahr 2027/2026",
+      "url": "https://schooleverywhere-ndsa.com/schooleverywhere/management/onlineadmission/applyonline/onlineadmission1.php",
+      "forceClosed": false
+    },
+    {
+      "start": "2027-02-01",
+      "end": "2027-03-31",
+      "interview": "Schuljahr 2027/2026",
+      "url": "https://schooleverywhere-ndsa.com/schooleverywhere/management/onlineadmission/applyonline/onlineadmission1.php",
+      "forceClosed": false
+    },
+    {
+      "start": "",
+      "end": "",
+      "interview": "Schuljahr 2027/2026",
+      "url": "https://schooleverywhere-ndsa.com/schooleverywhere/management/onlineadmission/applyonline/onlineadmission1.php",
+      "forceClosed": false
+    },
+    {
+      "start": "2026-12-13",
+      "end": "2027-01-31",
+      "interview": "Aufnahmeprüfungen in Arabisch und Mathematik",
+      "url": "https://to.fobizz.com/StarterPlus-Classes_Appliction_Form",
+      "forceClosed": false
+    }
+  ],
+  "banner": {
+    "title": "Ein neuer Anfang im Kindergarten",
+    "message": "",
+    "button": "Jetzt bewerben",
+    "stage": 0,
+    "visible": true
+  }
+}

@@ -12,16 +12,17 @@
           <a href="ueber-uns.html">Über uns</a>
           <a href="anmeldung.html">Anmeldung</a>
           <a href="schulleben.html">Schulleben</a>
+          <a href="termine.html">Termine</a>
           <a href="kontakt.html">Kontakt</a>
-          <a class="site-admissions" href="https://schooleverywhere-ndsa.com/schooleverywhere/management/onlineadmission/applyonline/onlineadmission1.php"
-             target="_blank" rel="noopener noreferrer"
-             aria-label="Jetzt anmelden – NDSA-Onlineformular (öffnet in einem neuen Tab)">Jetzt anmelden</a>
+          <a class="site-admissions" href="anmeldung.html#fristen">Jetzt anmelden</a>
         </nav>
       </div>
     </header>`;
 
   const page = location.pathname.split("/").pop() || "index.html";
-  const activePage = page.startsWith("schulleben-") ? "schulleben.html" : page;
+  const activePage = page.startsWith("schulleben-")
+    ? "schulleben.html"
+    : page === "starter-plus.html" ? "anmeldung.html" : page;
   const activeLink = [...document.querySelectorAll(".site-nav a")]
     .find(link => link.getAttribute("href") === activePage);
   activeLink?.setAttribute("aria-current", page === activePage ? "page" : "location");

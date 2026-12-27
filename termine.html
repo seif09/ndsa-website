@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Informationstage und weitere Termine der Neuen Deutschen Schule Alexandria.">
+  <title>Termine | Neue Deutsche Schule Alexandria</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=2">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="site-layout.css">
+  <link rel="stylesheet" href="termine.css">
+  <script defer src="header.js"></script>
+  <script defer src="footer.js"></script>
+  <script defer src="termine.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <div data-site-header></div>
+  <main id="inhalt" class="wrap">
+    <section class="intro">
+      <h1>Termine</h1>
+      <p>Informationstage und weitere Schultermine im Überblick.</p>
+    </section>
+    <section class="section" data-calendar aria-labelledby="calendar-month">
+      <noscript><p>Für den interaktiven Kalender benötigen Sie JavaScript.</p></noscript>
+      <div class="calendar-toolbar" data-calendar-controls hidden>
+        <h2 id="calendar-month" aria-live="polite"></h2>
+        <div class="calendar-actions">
+          <button type="button" data-month-step="-1" aria-label="Vorheriger Monat">‹</button>
+          <button type="button" data-calendar-today>Heute</button>
+          <button type="button" data-month-step="1" aria-label="Nächster Monat">›</button>
+        </div>
+        <div class="calendar-actions calendar-views" role="group" aria-label="Kalenderansicht">
+          <button type="button" data-view="month" aria-controls="calendar-grid">Monat</button>
+          <button type="button" data-view="agenda" aria-controls="calendar-agenda">Agenda</button>
+        </div>
+      </div>
+      <table class="calendar-grid" id="calendar-grid" aria-labelledby="calendar-month" hidden>
+        <thead><tr>
+          <th scope="col" abbr="Montag">Mo</th><th scope="col" abbr="Dienstag">Di</th>
+          <th scope="col" abbr="Mittwoch">Mi</th><th scope="col" abbr="Donnerstag">Do</th>
+          <th scope="col" abbr="Freitag">Fr</th><th scope="col" abbr="Samstag">Sa</th>
+          <th scope="col" abbr="Sonntag">So</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="calendar-agenda" id="calendar-agenda" hidden>
+        <div class="events-heading">
+          <h3 data-agenda-title aria-live="polite">Termine im Monat</h3>
+          <button type="button" data-clear-day hidden>Ganzer Monat</button>
+        </div>
+        <div data-event-list></div>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+</body>
+</html>
